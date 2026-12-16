@@ -1,0 +1,1090 @@
+{
+  "items": [
+    {
+      "colour": "Blue",
+      "fabric": "Denim",
+      "style": "Trucker",
+      "category": "Jacket"
+    },
+    {
+      "colour": "Black",
+      "fabric": "Denim",
+      "style": "Trucker",
+      "category": "Jacket"
+    },
+    {
+      "colour": "Indigo",
+      "fabric": "Denim",
+      "style": "Trucker",
+      "category": "Jacket"
+    },
+    {
+      "colour": "Stone",
+      "fabric": "Denim",
+      "style": "Cropped",
+      "category": "Jacket"
+    },
+    {
+      "colour": "Olive",
+      "fabric": "Canvas",
+      "style": "Trucker",
+      "category": "Jacket"
+    },
+    {
+      "colour": "Tan",
+      "fabric": "Suede",
+      "style": "Bomber",
+      "category": "Jacket"
+    },
+    {
+      "colour": "Charcoal",
+      "fabric": "Wool",
+      "style": "Work",
+      "category": "Jacket"
+    },
+    {
+      "colour": "Rust",
+      "fabric": "Corduroy",
+      "style": "Boxy",
+      "category": "Jacket"
+    },
+    {
+      "colour": "Blue",
+      "fabric": "Cotton",
+      "style": "Crew",
+      "category": "T-shirt"
+    },
+    {
+      "colour": "Blue",
+      "fabric": "Jersey",
+      "style": "Boxy",
+      "category": "T-shirt"
+    },
+    {
+      "colour": "Blue",
+      "fabric": "Linen",
+      "style": "V-neck",
+      "category": "T-shirt"
+    },
+    {
+      "colour": "Blue",
+      "fabric": "Cotton",
+      "style": "Pocket",
+      "category": "T-shirt"
+    },
+    {
+      "colour": "Red",
+      "fabric": "Cotton",
+      "style": "Crew",
+      "category": "T-shirt"
+    },
+    {
+      "colour": "White",
+      "fabric": "Jersey",
+      "style": "Boxy",
+      "category": "T-shirt"
+    },
+    {
+      "colour": "Black",
+      "fabric": "Linen",
+      "style": "V-neck",
+      "category": "T-shirt"
+    },
+    {
+      "colour": "Cream",
+      "fabric": "Cotton",
+      "style": "Pocket",
+      "category": "T-shirt"
+    },
+    {
+      "colour": "Blue",
+      "fabric": "Denim",
+      "style": "Straight",
+      "category": "Jeans"
+    },
+    {
+      "colour": "Indigo",
+      "fabric": "Denim",
+      "style": "Relaxed",
+      "category": "Jeans"
+    },
+    {
+      "colour": "Black",
+      "fabric": "Denim",
+      "style": "Slim",
+      "category": "Jeans"
+    },
+    {
+      "colour": "Stone",
+      "fabric": "Denim",
+      "style": "Straight",
+      "category": "Jeans"
+    },
+    {
+      "colour": "Grey",
+      "fabric": "Denim",
+      "style": "Wide",
+      "category": "Jeans"
+    },
+    {
+      "colour": "White",
+      "fabric": "Denim",
+      "style": "Relaxed",
+      "category": "Jeans"
+    },
+    {
+      "colour": "Olive",
+      "fabric": "Denim",
+      "style": "Slim",
+      "category": "Jeans"
+    },
+    {
+      "colour": "Tan",
+      "fabric": "Denim",
+      "style": "Wide",
+      "category": "Jeans"
+    },
+    {
+      "colour": "Blue",
+      "fabric": "Fleece",
+      "style": "Zip",
+      "category": "Hoodie"
+    },
+    {
+      "colour": "Olive",
+      "fabric": "Cotton",
+      "style": "Pullover",
+      "category": "Hoodie"
+    },
+    {
+      "colour": "Rust",
+      "fabric": "Fleece",
+      "style": "Boxy",
+      "category": "Hoodie"
+    },
+    {
+      "colour": "Cream",
+      "fabric": "Jersey",
+      "style": "Zip",
+      "category": "Hoodie"
+    },
+    {
+      "colour": "Charcoal",
+      "fabric": "Fleece",
+      "style": "Pullover",
+      "category": "Hoodie"
+    },
+    {
+      "colour": "Indigo",
+      "fabric": "Cotton",
+      "style": "Boxy",
+      "category": "Hoodie"
+    },
+    {
+      "colour": "Red",
+      "fabric": "Jersey",
+      "style": "Pullover",
+      "category": "Hoodie"
+    },
+    {
+      "colour": "Grey",
+      "fabric": "Cotton",
+      "style": "Zip",
+      "category": "Hoodie"
+    },
+    {
+      "colour": "Black",
+      "fabric": "Wool",
+      "style": "Crew",
+      "category": "Sweater"
+    },
+    {
+      "colour": "Tan",
+      "fabric": "Cashmere",
+      "style": "V-neck",
+      "category": "Sweater"
+    },
+    {
+      "colour": "Cream",
+      "fabric": "Wool",
+      "style": "Cable",
+      "category": "Sweater"
+    },
+    {
+      "colour": "Grey",
+      "fabric": "Merino",
+      "style": "Rollneck",
+      "category": "Sweater"
+    },
+    {
+      "colour": "Red",
+      "fabric": "Cashmere",
+      "style": "Crew",
+      "category": "Sweater"
+    },
+    {
+      "colour": "White",
+      "fabric": "Merino",
+      "style": "V-neck",
+      "category": "Sweater"
+    },
+    {
+      "colour": "Olive",
+      "fabric": "Wool",
+      "style": "Cable",
+      "category": "Sweater"
+    },
+    {
+      "colour": "Rust",
+      "fabric": "Merino",
+      "style": "Rollneck",
+      "category": "Sweater"
+    }
+  ],
+  "before": [
+    [
+      24,
+      16,
+      11,
+      10,
+      9
+    ],
+    [
+      32,
+      18,
+      14,
+      0,
+      6
+    ],
+    [
+      29,
+      17,
+      0,
+      4,
+      5
+    ],
+    [
+      19,
+      6,
+      0,
+      1,
+      5
+    ],
+    [
+      38,
+      25,
+      22,
+      2,
+      5
+    ],
+    [
+      33,
+      23,
+      4,
+      2,
+      6
+    ],
+    [
+      28,
+      3,
+      0,
+      4,
+      1
+    ],
+    [
+      39,
+      26,
+      5,
+      0,
+      33
+    ],
+    [
+      11,
+      10,
+      9,
+      24,
+      16
+    ],
+    [
+      11,
+      10,
+      8,
+      24,
+      16
+    ],
+    [
+      11,
+      9,
+      8,
+      24,
+      16
+    ],
+    [
+      10,
+      9,
+      8,
+      24,
+      16
+    ],
+    [
+      36,
+      30,
+      11,
+      10,
+      9
+    ],
+    [
+      37,
+      21,
+      14,
+      11,
+      10
+    ],
+    [
+      32,
+      18,
+      1,
+      11,
+      10
+    ],
+    [
+      34,
+      27,
+      11,
+      10,
+      9
+    ],
+    [
+      24,
+      0,
+      18,
+      11,
+      10
+    ],
+    [
+      29,
+      2,
+      16,
+      22,
+      23
+    ],
+    [
+      32,
+      16,
+      1,
+      14,
+      20
+    ],
+    [
+      3,
+      16,
+      18,
+      23,
+      22
+    ],
+    [
+      35,
+      31,
+      18,
+      16,
+      21
+    ],
+    [
+      37,
+      13,
+      18,
+      16,
+      20
+    ],
+    [
+      38,
+      25,
+      4,
+      17,
+      16
+    ],
+    [
+      33,
+      5,
+      22,
+      17,
+      16
+    ],
+    [
+      0,
+      16,
+      11,
+      10,
+      9
+    ],
+    [
+      38,
+      4,
+      22,
+      29,
+      24
+    ],
+    [
+      7,
+      39,
+      24,
+      30,
+      33
+    ],
+    [
+      34,
+      25,
+      24,
+      28,
+      29
+    ],
+    [
+      6,
+      24,
+      25,
+      30,
+      27
+    ],
+    [
+      2,
+      17,
+      24,
+      25,
+      27
+    ],
+    [
+      36,
+      12,
+      24,
+      31,
+      28
+    ],
+    [
+      35,
+      20,
+      24,
+      30,
+      28
+    ],
+    [
+      1,
+      14,
+      18,
+      36,
+      35
+    ],
+    [
+      5,
+      23,
+      36,
+      38,
+      39
+    ],
+    [
+      15,
+      27,
+      33,
+      36,
+      5
+    ],
+    [
+      31,
+      20,
+      32,
+      37,
+      36
+    ],
+    [
+      12,
+      30,
+      33,
+      32,
+      37
+    ],
+    [
+      13,
+      21,
+      32,
+      35,
+      36
+    ],
+    [
+      4,
+      25,
+      22,
+      33,
+      36
+    ],
+    [
+      7,
+      26,
+      33,
+      36,
+      32
+    ]
+  ],
+  "structured": [
+    [
+      1,
+      2,
+      4,
+      3,
+      16
+    ],
+    [
+      0,
+      2,
+      4,
+      3,
+      18
+    ],
+    [
+      0,
+      1,
+      4,
+      3,
+      17
+    ],
+    [
+      1,
+      0,
+      19,
+      5,
+      4
+    ],
+    [
+      1,
+      0,
+      2,
+      3,
+      6
+    ],
+    [
+      3,
+      4,
+      6,
+      2,
+      1
+    ],
+    [
+      4,
+      5,
+      34,
+      3,
+      32
+    ],
+    [
+      26,
+      4,
+      5,
+      3,
+      0
+    ],
+    [
+      12,
+      11,
+      10,
+      15,
+      14
+    ],
+    [
+      13,
+      11,
+      8,
+      10,
+      15
+    ],
+    [
+      14,
+      11,
+      8,
+      15,
+      12
+    ],
+    [
+      15,
+      8,
+      10,
+      12,
+      14
+    ],
+    [
+      8,
+      11,
+      10,
+      32,
+      15
+    ],
+    [
+      9,
+      11,
+      15,
+      8,
+      10
+    ],
+    [
+      10,
+      15,
+      11,
+      8,
+      12
+    ],
+    [
+      11,
+      14,
+      10,
+      8,
+      12
+    ],
+    [
+      19,
+      23,
+      18,
+      22,
+      20
+    ],
+    [
+      21,
+      23,
+      16,
+      20,
+      22
+    ],
+    [
+      22,
+      16,
+      23,
+      20,
+      21
+    ],
+    [
+      16,
+      23,
+      18,
+      21,
+      22
+    ],
+    [
+      23,
+      16,
+      21,
+      18,
+      19
+    ],
+    [
+      17,
+      16,
+      23,
+      20,
+      18
+    ],
+    [
+      18,
+      16,
+      23,
+      21,
+      19
+    ],
+    [
+      20,
+      16,
+      21,
+      19,
+      22
+    ],
+    [
+      31,
+      26,
+      28,
+      27,
+      29
+    ],
+    [
+      28,
+      31,
+      30,
+      29,
+      24
+    ],
+    [
+      24,
+      28,
+      29,
+      7,
+      31
+    ],
+    [
+      30,
+      31,
+      24,
+      29,
+      25
+    ],
+    [
+      25,
+      24,
+      26,
+      30,
+      31
+    ],
+    [
+      31,
+      25,
+      26,
+      24,
+      27
+    ],
+    [
+      27,
+      25,
+      28,
+      31,
+      29
+    ],
+    [
+      24,
+      29,
+      25,
+      27,
+      28
+    ],
+    [
+      36,
+      38,
+      34,
+      12,
+      8
+    ],
+    [
+      36,
+      37,
+      38,
+      34,
+      10
+    ],
+    [
+      38,
+      32,
+      33,
+      36,
+      6
+    ],
+    [
+      39,
+      37,
+      33,
+      38,
+      32
+    ],
+    [
+      32,
+      33,
+      12,
+      38,
+      34
+    ],
+    [
+      35,
+      39,
+      33,
+      38,
+      10
+    ],
+    [
+      34,
+      32,
+      33,
+      36,
+      37
+    ],
+    [
+      35,
+      37,
+      33,
+      38,
+      32
+    ]
+  ],
+  "after": [
+    [
+      1,
+      2,
+      4,
+      3,
+      6
+    ],
+    [
+      0,
+      2,
+      4,
+      3,
+      6
+    ],
+    [
+      0,
+      1,
+      4,
+      3,
+      5
+    ],
+    [
+      1,
+      0,
+      2,
+      5,
+      4
+    ],
+    [
+      1,
+      0,
+      2,
+      3,
+      6
+    ],
+    [
+      3,
+      4,
+      6,
+      2,
+      1
+    ],
+    [
+      4,
+      5,
+      3,
+      1,
+      0
+    ],
+    [
+      4,
+      5,
+      3,
+      0,
+      2
+    ],
+    [
+      12,
+      11,
+      15,
+      10,
+      14
+    ],
+    [
+      13,
+      11,
+      8,
+      10,
+      15
+    ],
+    [
+      14,
+      11,
+      8,
+      15,
+      12
+    ],
+    [
+      15,
+      8,
+      12,
+      10,
+      14
+    ],
+    [
+      8,
+      11,
+      15,
+      10,
+      14
+    ],
+    [
+      9,
+      11,
+      15,
+      8,
+      10
+    ],
+    [
+      10,
+      15,
+      11,
+      8,
+      12
+    ],
+    [
+      11,
+      8,
+      12,
+      14,
+      10
+    ],
+    [
+      19,
+      23,
+      18,
+      22,
+      20
+    ],
+    [
+      21,
+      23,
+      16,
+      20,
+      22
+    ],
+    [
+      22,
+      16,
+      23,
+      20,
+      21
+    ],
+    [
+      16,
+      23,
+      18,
+      21,
+      22
+    ],
+    [
+      23,
+      16,
+      21,
+      18,
+      19
+    ],
+    [
+      17,
+      16,
+      23,
+      20,
+      18
+    ],
+    [
+      18,
+      16,
+      23,
+      21,
+      19
+    ],
+    [
+      20,
+      16,
+      21,
+      19,
+      22
+    ],
+    [
+      26,
+      31,
+      28,
+      27,
+      29
+    ],
+    [
+      31,
+      29,
+      28,
+      30,
+      24
+    ],
+    [
+      24,
+      28,
+      29,
+      31,
+      27
+    ],
+    [
+      30,
+      31,
+      24,
+      29,
+      25
+    ],
+    [
+      24,
+      25,
+      26,
+      30,
+      31
+    ],
+    [
+      31,
+      25,
+      26,
+      24,
+      27
+    ],
+    [
+      27,
+      25,
+      28,
+      31,
+      29
+    ],
+    [
+      29,
+      25,
+      24,
+      27,
+      28
+    ],
+    [
+      36,
+      38,
+      34,
+      35,
+      37
+    ],
+    [
+      36,
+      37,
+      38,
+      34,
+      35
+    ],
+    [
+      38,
+      32,
+      33,
+      36,
+      37
+    ],
+    [
+      39,
+      37,
+      33,
+      38,
+      32
+    ],
+    [
+      32,
+      33,
+      38,
+      34,
+      35
+    ],
+    [
+      35,
+      39,
+      33,
+      38,
+      34
+    ],
+    [
+      34,
+      32,
+      33,
+      36,
+      37
+    ],
+    [
+      35,
+      37,
+      33,
+      38,
+      32
+    ]
+  ]
+}
